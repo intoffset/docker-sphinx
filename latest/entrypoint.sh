@@ -1,20 +1,21 @@
 #!/bin/bash
 
+# Initialize variables
+repository=""
+branch=""
+html_dir="_build/html"
+
 # help
 show_help() {
     echo "Usage: docker run -p 8080:80 -it dockerrunit/sphinx -r <repository> [option...] "
     echo
     echo "  -r  Git repository of sphinx"
     echo "  -b  Branch or Tag to checkout"
-    echo "  -d  Directory of builded html"
+    echo "  -d  Directory of builded html (default: ${html_dir})"
     echo
     echo "Browse http://localhost:8080/sphinx"
 }
 
-
-# Initialize variables
-html_dir="_build/html"
-repository=""
 
 # Parse arguments
 OPTIND=1

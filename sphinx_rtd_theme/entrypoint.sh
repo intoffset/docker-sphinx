@@ -6,7 +6,7 @@ show_help() {
     echo
     echo "  -r  Git repository of sphinx"
     echo "  -b  Branch or Tag to checkout"
-    echo "  -d  Directory of builded html"
+    echo "  -d  Directory of builded html (default: ${html_dir})"
     echo
     echo "Browse http://localhost:8080/sphinx"
 }
